@@ -2,7 +2,7 @@
 
 [package]
 name = "test_framework_oss"
-version = "0.2.5"
+version = "0.3.0"
 edition = "2024"
 
 [features]
@@ -13,3 +13,4 @@ nape_filesystem = []
 
 [dev-dependencies]
 kernel_oss = { git = "https://github.com/attestify/kernel-oss.git", tag = "0.4.0", version = "=0.4.0" }
+kernel_oss_current = { package = "kernel_oss", git = "ssh://git@github.com/attestify/kernel-oss.git", tag = "0.8.0", version = "=0.8.0" }
